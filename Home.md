@@ -6,3 +6,6 @@ Welcome to the Tools wiki!
 
 - [汉语输入](input_pinyin)
 
+## 虚拟机
+
+- [自适应屏幕](auto_resize)
