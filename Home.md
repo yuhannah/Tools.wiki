@@ -9,3 +9,5 @@ Welcome to the Tools wiki!
 ## 虚拟机
 
 - [自适应屏幕](auto_resize)
+
+- [设置共享文件夹](share_directory)
