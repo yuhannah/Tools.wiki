@@ -14,6 +14,6 @@ Welcome to the Tools wiki!
 
 ## Jetbrains系列
 
-- [CLion安装破解及桌面启动图标设置](clion_install)
-- [Jetbrains插件安装及推荐](jetbrains_plugins)
+- [CLion 安装破解及桌面启动图标设置](clion_install)
+- [Jetbrains 插件安装及推荐](jetbrains_plugins)
 
