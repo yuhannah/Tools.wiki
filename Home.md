@@ -11,3 +11,8 @@ Welcome to the Tools wiki!
 - [自适应屏幕](auto_resize)
 
 - [设置共享文件夹](share_directory)
+
+## Jetbrains系列
+
+- [CLion安装破解及桌面启动图标设置](clion_install)
+
