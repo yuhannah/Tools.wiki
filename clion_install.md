@@ -134,3 +134,7 @@ CLion 是以 IntelliJ 为基础，专为开发 C 及 C++ 所设计的跨平台 I
      ```
 
   4. 添加后就可以在 search 里面搜索到 CLion 了
+
+## 快捷键参考手册
+
+打开 IDE，`Help-->Keymap Reference`可打开快捷键参考手册。
