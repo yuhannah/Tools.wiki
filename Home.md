@@ -21,3 +21,15 @@ Welcome to the Tools wiki!
 
 - [Aria2C](aria2c)
 - [IDM](idm)
+
+## 文本编辑
+
+- [Typora](typora)
+
+## 思维导图
+
+- [Ubuntu16.04LTS安装及破解 XMIND8 Pro](xmind_install)
+
+## Ubuntu App
+
+- [Ubuntu16.04安装deb企业微信](ubuntu_wechat)
