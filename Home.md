@@ -17,3 +17,7 @@ Welcome to the Tools wiki!
 - [CLion 安装破解及桌面启动图标设置](clion_install)
 - [Jetbrains 插件安装及推荐](jetbrains_plugins)
 
+## 下载工具
+
+- [Aria2C](aria2c)
+- [IDM](idm)
