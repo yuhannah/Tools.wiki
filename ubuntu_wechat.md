@@ -42,6 +42,8 @@ cd deepin-wine-for-ubuntu
 ```
 cd ~/software/
 wget http://mirrors.aliyun.com/deepin/pool/non-free/d/deepin.com.weixin.work/deepin.com.weixin.work_2.4.16.1347deepin0_i386.deb
+# 或者
+wget http://mirrors.aliyun.com/deepin/pool/non-free/d/deepin.com.weixin.work/deepin.com.weixin.work_2.8.10.2010deepin0_i386.deb
 ```
 
 其他诸如微信、QQ、淘宝、百度云盘、Foxmail、微信开发工具等资源下载地址：
@@ -107,3 +109,9 @@ sudo chmod +x run.sh
 ```
 
 重启QQ就可以了。
+
+（3）企业微信无法显示图片
+原因：系统中缺少企业微信和微信需要的图片库。
+```
+sudo apt-get install libjpeg62:i386
+```
