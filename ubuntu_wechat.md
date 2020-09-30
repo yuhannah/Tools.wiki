@@ -58,6 +58,11 @@ http://mirrors.aliyun.com/deepin/pool/non-free/d/
 sudo dpkg -i deepin.com.weixin.work_2.4.16.1347deepin0_i386.deb
 ```
 
+卸载
+```
+sudo dpkg -r deepin.com.weixin.work
+```
+
 ## Step5：安装完毕
 
 最后：在ubuntu的搜索器中搜索“wechat”，打开运行即可。
