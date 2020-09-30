@@ -111,6 +111,7 @@ sudo chmod +x run.sh
 重启QQ就可以了。
 
 （3）企业微信无法显示图片
+
 原因：系统中缺少企业微信和微信需要的图片库。
 ```
 sudo apt-get install libjpeg62:i386
