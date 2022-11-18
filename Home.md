@@ -46,8 +46,3 @@ Welcome to the Tools wiki!
 ## KUbuntu和Ubuntu共存的问题
 
 - [Windows10 系统上安装两个虚拟系统](two_virtual_machine)
-
-3.CLion2020破解
-4.Chrome重装
-5.共享文件夹
-6.
