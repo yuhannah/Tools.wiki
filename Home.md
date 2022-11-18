@@ -14,7 +14,10 @@ Welcome to the Tools wiki!
 
 ## Jetbrains系列
 
-- [CLion 安装破解及桌面启动图标设置](clion_install)
+- [CLion 2018 安装破解及桌面启动图标设置](clion_install_2018)
+
+- [CLion 2020 安装破解](clion_install_2020)
+
 - [Jetbrains 插件安装及推荐](jetbrains_plugins)
 
 ## 下载工具
@@ -40,7 +43,10 @@ Welcome to the Tools wiki!
 
 - [KUbuntu安装](install_KUbuntu)
 
-2.KUbuntu和Ubuntu共存的问题
+## KUbuntu和Ubuntu共存的问题
+
+- [Windows10 系统上安装两个虚拟系统](two_virtual_machine)
+
 3.CLion2020破解
 4.Chrome重装
 5.共享文件夹
