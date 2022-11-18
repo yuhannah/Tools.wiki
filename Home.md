@@ -33,3 +33,15 @@ Welcome to the Tools wiki!
 ## Ubuntu App
 
 - [Ubuntu16.04安装deb企业微信](ubuntu_wechat)
+
+# KUbuntu
+TODO:
+## KUbuntu安装
+
+- [KUbuntu安装](KUbuntu安装)
+
+2.KUbuntu和Ubuntu共存的问题
+3.CLion2020破解
+4.Chrome重装
+5.共享文件夹
+6.
