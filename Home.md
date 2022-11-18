@@ -35,10 +35,10 @@ Welcome to the Tools wiki!
 - [Ubuntu16.04安装deb企业微信](ubuntu_wechat)
 
 # KUbuntu
-TODO:
+
 ## KUbuntu安装
 
-- [KUbuntu安装](KUbuntu安装)
+- [KUbuntu安装](install_KUbuntu)
 
 2.KUbuntu和Ubuntu共存的问题
 3.CLion2020破解
