@@ -1,4 +1,4 @@
-# CLion 安装及破解
+# CLion 2018 安装及破解
 
 **重要！国内破解网站：http://idea.imsxm.com** 
 
