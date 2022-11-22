@@ -20,9 +20,12 @@ Welcome to the Tools wiki!
 
 - [Jetbrains 插件安装及推荐](jetbrains_plugins)
 
+- [CLion 2020 中文输入](clion_zh_input)
+
 ## 下载工具
 
 - [Aria2C](aria2c)
+
 - [IDM](idm)
 
 ## 文本编辑
