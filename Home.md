@@ -40,6 +40,10 @@ Welcome to the Tools wiki!
 
 - [Ubuntu16.04安装deb企业微信](ubuntu_wechat)
 
+## 其他
+
+- [系统卡死](system_crash)
+
 # KUbuntu
 
 ## KUbuntu安装
