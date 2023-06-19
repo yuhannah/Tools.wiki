@@ -40,6 +40,10 @@ Welcome to the Tools wiki!
 
 - [Ubuntu16.04安装deb企业微信](ubuntu_wechat)
 
+## GPU
+
+- [GPU 安装驱动](GPU_Driver)
+
 ## 其他
 
 - [系统卡死](system_crash)
