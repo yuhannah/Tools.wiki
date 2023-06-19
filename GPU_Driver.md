@@ -40,21 +40,23 @@ $ lspci
 00:1f.3 Audio device: Intel Corporation Device 06c8
 00:1f.4 SMBus: Intel Corporation Device 06a3
 00:1f.5 Serial bus controller [0c80]: Intel Corporation Device 06a4
-**01:00.0 VGA compatible controller: NVIDIA Corporation Device 1c31 (rev a1)**
+01:00.0 VGA compatible controller: NVIDIA Corporation Device 1c31 (rev a1)
 01:00.1 Audio device: NVIDIA Corporation Device 10f1 (rev a1)
 04:00.0 Ethernet controller: Intel Corporation Device 15f3 (rev 02)
 05:00.0 Non-Volatile memory controller: Samsung Electronics Co Ltd Device a808
 ```
 
-上述显示VGA型号：1c31
-但是官网(http://pci-ids.ucw.cz/read/PC?restrict=1)没有1c31的型号信息。
+上述显示VGA型号：**1c31**
+但是官网没有1c31的型号信息。http://pci-ids.ucw.cz/read/PC?restrict=1
 
+```
 1c2c    Silicom Denmark    previously Fiberblaze
 1c32    Highland Technology, Inc.    Used on V120 VME Crate Controller
 1c33    Daktronics, Inc    
 1c36    Annapurna Labs Ltd.    
 1c3b    Accensus, LLC    
 1c44    Enmotus Inc   
+```
 
 最后是根据另一台一样的高配电脑一样的显卡查询了驱动信息：**NVIDIA QUADRO P2200**
 
@@ -62,6 +64,7 @@ $ lspci
 
 https://www.nvidia.cn/Download/index.aspx?lang=cn
 
+```
 在下方的下拉列表中进行选择，针对您的 NVIDIA 产品确定合适的驱动。
 产品类型:NVIDIA RTX/Quadro
 产品系列:Quadro Series
@@ -80,7 +83,7 @@ Linux x64 (AMD64/EM64T) Display Driver
 Quadro Series:
 
 Quadro GV100, Quadro GP100, Quadro P6000, Quadro P5200, Quadro P5000, Quadro P4000, Quadro P2200, Quadro P2000, Quadro P1000, Quadro P620, Quadro P600, Quadro P400, Quadro M6000 24GB, Quadro M6000, Quadro M5000, Quadro M4000, Quadro M2000, Quadro K2200, Quadro K1200, Quadro K620
-
+```
 
 将下载好的驱动放在容易记住的目录下，后续安装没有图形界面，只能通过命令进行操作，方便起见，建议放在/home下。
 
